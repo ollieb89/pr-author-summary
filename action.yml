@@ -1,0 +1,10 @@
+name: 'PR Author Summary'
+description: 'Summarizes PR author history for reviewers'
+inputs:
+  github-token:
+    description: 'GitHub token'
+    required: true
+    default: ${{ github.token }}
+runs:
+  using: 'node20'
+  main: 'dist/index.js'
